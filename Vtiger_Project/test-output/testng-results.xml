@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-15T12:19:43 IST" name="Default suite" finished-at="2025-11-15T12:20:17 IST" duration-ms="33591">
+    <groups>
+    </groups>
+    <test started-at="2025-11-15T12:19:43 IST" name="Default test" finished-at="2025-11-15T12:20:17 IST" duration-ms="33591">
+      <class name="contacts.TC_VT_002_Test">
+        <test-method is-config="true" signature="reportConfig()[pri:0, instance:contacts.TC_VT_002_Test@6150c3ec]" started-at="2025-11-15T12:19:43 IST" name="reportConfig" finished-at="2025-11-15T12:19:43 IST" duration-ms="268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reportConfig -->
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:contacts.TC_VT_002_Test@6150c3ec]" started-at="2025-11-15T12:19:43 IST" name="openBrowser" finished-at="2025-11-15T12:19:47 IST" duration-ms="3765" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="login()[pri:0, instance:contacts.TC_VT_002_Test@6150c3ec]" started-at="2025-11-15T12:19:47 IST" name="login" finished-at="2025-11-15T12:19:47 IST" duration-ms="519" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="createContact()[pri:0, instance:contacts.TC_VT_002_Test@6150c3ec]" started-at="2025-11-15T12:19:47 IST" name="createContact" finished-at="2025-11-15T12:20:13 IST" duration-ms="25790" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createContact -->
+        <test-method is-config="true" signature="signOut()[pri:0, instance:contacts.TC_VT_002_Test@6150c3ec]" started-at="2025-11-15T12:20:13 IST" name="signOut" finished-at="2025-11-15T12:20:16 IST" duration-ms="2969" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signOut -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:contacts.TC_VT_002_Test@6150c3ec]" started-at="2025-11-15T12:20:16 IST" name="closeBrowser" finished-at="2025-11-15T12:20:17 IST" duration-ms="496" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="reportBackup()[pri:0, instance:contacts.TC_VT_002_Test@6150c3ec]" started-at="2025-11-15T12:20:17 IST" name="reportBackup" finished-at="2025-11-15T12:20:17 IST" duration-ms="422" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reportBackup -->
+      </class> <!-- contacts.TC_VT_002_Test -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
